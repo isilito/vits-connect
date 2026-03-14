@@ -1,0 +1,357 @@
+@import url("https://fonts.googleapis.com/css?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+:root {
+  --primary-color: #2E86C1;
+  --secondary-color: #117864;
+  --accent-color: #ff5722;
+  --dark-color: #212F3D;
+  --light-color: #F8F9F9;
+  --bg-color: #0d1b2a;
+  --text-light: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--light-color);
+  color: var(--dark-color);
+  line-height: 1.6;
+}
+
+header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 2rem 5%;
+  z-index: 100;
+  background: transparent;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav .logo a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+nav .logo img {
+  height: 35px;
+  width: auto;
+}
+
+nav .logo span {
+  color: #ff7f00;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  padding-bottom: 6px;
+  border-bottom: 3px solid transparent;
+  transition: border-color 0.3s ease, opacity 0.3s ease;
+}
+
+nav ul li a:hover {
+  border-bottom: 3px solid var(--accent-color);
+  opacity: 1;
+}
+
+.subpage-hero {
+  background-color: var(--bg-color);
+  padding: 8rem 5% 4rem 5%;
+  text-align: center;
+  color: var(--text-light);
+}
+
+.subpage-hero h1 {
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+
+.filters-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 3rem 5%;
+  background-color: var(--light-color);
+}
+
+.filters-container select,
+.filters-container input {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.95rem;
+  outline: none;
+  color: var(--dark-color);
+}
+
+.filters-container select:focus,
+.filters-container input:focus {
+  border-color: var(--accent-color);
+}
+
+.filters-container span {
+  font-weight: 500;
+  color: var(--dark-color);
+}
+
+.filters-container button {
+  background-color: var(--accent-color);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.filters-container button:hover {
+  background-color: #e64a19;
+}
+
+.events-grid-section {
+  padding: 0 5% 5rem 5%;
+  background-color: var(--light-color);
+}
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.event-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  text-align: left;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.event-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.event-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.event-card-body {
+  padding: 2rem;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.event-card-body p {
+  color: var(--accent-color);
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+}
+
+.event-card-body h3 {
+  font-size: 1.4rem;
+  color: var(--dark-color);
+  margin-bottom: 2rem;
+  font-weight: 600;
+}
+
+.event-card-body button {
+  width: 100%;
+  background-color: var(--accent-color);
+  color: white;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.event-card-body button:hover {
+  background-color: #e64a19;
+}
+
+footer {
+  background-color: var(--bg-color);
+  color: var(--text-light);
+  padding: 4rem 5% 2rem 5%;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2.5rem;
+}
+
+.footer-brand h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0 1.5rem;
+  white-space: nowrap;
+  letter-spacing: 0.5px;
+}
+
+.footer-brand::before,
+.footer-brand::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.2);
+  max-width: 400px;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+  margin-bottom: 4rem;
+}
+
+.footer-links a {
+  color: var(--text-light);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: var(--accent-color);
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.7);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 2rem;
+}
+
+.back-to-top {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.7);
+  padding-bottom: 2px;
+  transition: all 0.3s ease;
+}
+
+.back-to-top:hover {
+  color: #ffffff;
+  border-bottom-color: #ffffff;
+}
+
+
+/* RESPONSIVE DESIGN (MOBILE & TABLET) */
+
+@media screen and (max-width: 768px) {
+
+  nav {
+    flex-direction: column;
+    gap: 1.5rem;
+    padding-top: 1rem;
+  }
+
+
+  nav .logo a {
+    justify-content: center;
+    font-size: 1.4rem; 
+  }
+
+  nav ul {
+    width: 100%;
+    justify-content: center;
+    gap: 15px; 
+    flex-wrap: wrap; 
+  }
+
+  nav ul li a {
+    font-size: 0.9rem; 
+  }
+
+
+  .subpage-hero {
+    padding-top: 10rem; 
+  }
+}
+
+@media screen and (max-width: 480px) {
+  nav ul {
+    gap: 10px;
+  }
+  
+  nav ul li a {
+    font-size: 0.85rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+
+  .events-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .event-card img {
+    height: 180px;
+  }
+
+  .event-card-body {
+    padding: 1.2rem;
+  }
+
+  .event-card-body h3 {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+  }
+}
